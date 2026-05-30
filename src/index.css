@@ -1,0 +1,29 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #181818;
+  --border: #e5e4e7;
+  --bg-mid: rgba(255, 255, 255, 0.03);
+  --sans: "Source Sans 3", sans-serif;
+  --heading: "Source Sans 3", sans-serif;
+
+  font-family: "Source Sans 3", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+#root {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+body {
+  color: #fff;
+}
+p {
+  margin: 0;
+}

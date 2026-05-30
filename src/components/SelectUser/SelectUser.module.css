@@ -1,0 +1,29 @@
+.selecte-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.selecte-wrapper button {
+    align-self: center;
+    
+}
+.header-select {
+    padding: 10px;
+    background: none;
+    color: #fff;
+    border-radius: 8px;
+    border: 1px solid #323232;
+}
+
+.header-select:focus-visible {
+    background: #181818;
+
+}
+
+.header-select option {
+    background: #181818;
+    border-radius: 8px;
+    margin: 10px;
+}

@@ -1,0 +1,12 @@
+.journal-input {
+    color: #fff;
+    color-scheme: dark;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    width: 100%;
+}
+.invalid {
+    border: 1px solid red;
+    background: rgb(71, 26, 26);
+}

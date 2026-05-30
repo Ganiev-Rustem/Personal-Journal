@@ -1,0 +1,15 @@
+.card-button {
+    border-radius: 3px;
+    padding: 20px;
+    background: var(--bg-mid);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-align: start;
+    display: block;
+    width: 100%;
+}
+
+.card-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,53 @@
+.journal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #fff;
+}
+
+
+.journal-textarea {
+    color: #fff;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    resize: block;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+}
+.title input {
+    font-size: 32px;
+}
+
+.input-div {
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid #2f2f2f;
+}
+.input-div label {
+    color: #a3a3a3;
+    max-width: 100px;
+    width: 100%;
+    margin-right: 8px;
+}
+.invalid {
+    border: 1px solid red;
+    background: rgb(71, 26, 26);
+}
+
+.delete {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    height: 30px;
+    width: 30px;
+
+}
+.delete:hover {
+    background: rgb(255, 255, 255, 0.05);
+    border-radius: 50%;
+}
